@@ -1,0 +1,18 @@
+# Model ağırlıkları (GitHub 100MB limitini aşıyor)
+bert_command_model/model.safetensors
+*.safetensors
+*.bin
+*.pt
+*.onnx
+
+# Ses dosyası (geçici kayıt)
+input.wav
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Sanal ortam
+venv/
+.env/
