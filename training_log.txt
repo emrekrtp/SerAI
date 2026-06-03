@@ -1,0 +1,59 @@
+=====================================================================
+AKADEMIK DEGERLENDIRME ICIN VERI SETI GENERATORU CALISTIRILIYOR
+Toplam Uretilen Benzersiz Temiz Cumle Sayisi: 5397
+Guraltu Enjeksiyonu: 219 adet verinin etiketi kasitli olarak bozuldu (%4.0 oraninda)
+=====================================================================
+
+Egitim Seti Boyutu   : 4317 ornek
+Dogrulama Seti Boyutu: 1080 ornek
+[OK] Egitilen tum veri kumesi 'command_dataset.json' adıyla kaydedildi.
+
+Turkce BERT Tokenizer Yukleniyor (dbmdz/bert-base-turkish-cased)...
+Onceden Egitilmis Turkce BERT Modeli Yukleniyor (dbmdz/bert-base-turkish-cased)...
+Egitim Cihazi (Device): cuda
+
+--- TURKCE BERT INCE AYAR (FINE-TUNING) EGITIMI BASLIYOR (20 EPOCH) ---
+Epoch 01/20 | Egitim Kaybi: 0.5859 | Egitim Dogrulugu: 78.27% | Dogrulama Kaybi: 0.1859 | Dogrulama Dogrulugu: 96.67%
+  [CHECKPOINT] En iyi dogrulama kaybi guncellendi (0.1859). Model './bert_command_model' klasorune kaydedildi.
+Epoch 02/20 | Egitim Kaybi: 0.2254 | Egitim Dogrulugu: 95.76% | Dogrulama Kaybi: 0.1897 | Dogrulama Dogrulugu: 96.67%
+Epoch 03/20 | Egitim Kaybi: 0.2203 | Egitim Dogrulugu: 95.71% | Dogrulama Kaybi: 0.1905 | Dogrulama Dogrulugu: 96.67%
+Epoch 04/20 | Egitim Kaybi: 0.2175 | Egitim Dogrulugu: 95.71% | Dogrulama Kaybi: 0.1983 | Dogrulama Dogrulugu: 96.48%
+Epoch 05/20 | Egitim Kaybi: 0.2159 | Egitim Dogrulugu: 95.71% | Dogrulama Kaybi: 0.2010 | Dogrulama Dogrulugu: 96.67%
+Epoch 06/20 | Egitim Kaybi: 0.2071 | Egitim Dogrulugu: 95.76% | Dogrulama Kaybi: 0.2008 | Dogrulama Dogrulugu: 96.67%
+Epoch 07/20 | Egitim Kaybi: 0.1963 | Egitim Dogrulugu: 95.74% | Dogrulama Kaybi: 0.2084 | Dogrulama Dogrulugu: 96.57%
+Epoch 08/20 | Egitim Kaybi: 0.1922 | Egitim Dogrulugu: 95.60% | Dogrulama Kaybi: 0.2069 | Dogrulama Dogrulugu: 96.67%
+Epoch 09/20 | Egitim Kaybi: 0.1748 | Egitim Dogrulugu: 95.78% | Dogrulama Kaybi: 0.2309 | Dogrulama Dogrulugu: 96.30%
+Epoch 10/20 | Egitim Kaybi: 0.1642 | Egitim Dogrulugu: 95.92% | Dogrulama Kaybi: 0.2263 | Dogrulama Dogrulugu: 96.57%
+Epoch 11/20 | Egitim Kaybi: 0.1506 | Egitim Dogrulugu: 95.90% | Dogrulama Kaybi: 0.2482 | Dogrulama Dogrulugu: 95.56%
+Epoch 12/20 | Egitim Kaybi: 0.1437 | Egitim Dogrulugu: 96.09% | Dogrulama Kaybi: 0.2391 | Dogrulama Dogrulugu: 95.83%
+Epoch 13/20 | Egitim Kaybi: 0.1241 | Egitim Dogrulugu: 96.22% | Dogrulama Kaybi: 0.2714 | Dogrulama Dogrulugu: 94.63%
+Epoch 14/20 | Egitim Kaybi: 0.1125 | Egitim Dogrulugu: 96.25% | Dogrulama Kaybi: 0.3052 | Dogrulama Dogrulugu: 93.52%
+Epoch 15/20 | Egitim Kaybi: 0.0985 | Egitim Dogrulugu: 96.62% | Dogrulama Kaybi: 0.3027 | Dogrulama Dogrulugu: 93.80%
+Epoch 16/20 | Egitim Kaybi: 0.0889 | Egitim Dogrulugu: 96.76% | Dogrulama Kaybi: 0.2927 | Dogrulama Dogrulugu: 94.26%
+Epoch 17/20 | Egitim Kaybi: 0.0761 | Egitim Dogrulugu: 97.43% | Dogrulama Kaybi: 0.3686 | Dogrulama Dogrulugu: 92.13%
+Epoch 18/20 | Egitim Kaybi: 0.0733 | Egitim Dogrulugu: 97.36% | Dogrulama Kaybi: 0.3704 | Dogrulama Dogrulugu: 92.31%
+Epoch 19/20 | Egitim Kaybi: 0.0542 | Egitim Dogrulugu: 98.05% | Dogrulama Kaybi: 0.3660 | Dogrulama Dogrulugu: 92.31%
+Epoch 20/20 | Egitim Kaybi: 0.0409 | Egitim Dogrulugu: 98.61% | Dogrulama Kaybi: 0.4043 | Dogrulama Dogrulugu: 92.04%
+
+--- EGITIM TAMAMLANDI, GRAFIKLER VE METRIKLER OLUSTURULUYOR ---
+[OK] Egitim egrileri grafigi 'bert_training_curves.png' olarak kaydedildi.
+
+[...] En iyi model agirliklari yukleniyor: ./bert_command_model
+[OK] Karmasiklik matrisi grafigi 'bert_confusion_matrix.png' olarak kaydedildi.
+
+--- DETAYLI KARMASIKLIK MATRISI (CONFUSION MATRIX) TABLOSU ---
+               POMPA_AC  POMPA_KAPAT  OTOMATIK_MOD  DURUM_BILGISI
+POMPA_AC    :          296           3           1           1
+POMPA_KAPAT :            3         301           2           5
+OTOMATIK_MOD:            4           8         173           3
+DURUM_BILGISI:            4           1           1         274
+
+--- BERT DOGRULAMA SETI DEGERLENDIRME METRIKLERI ---
+Genel Dogruluk (Overall Accuracy): 96.67%
+Makro Ortalama F1-Skoru (Macro F1): 96.49%
+Sinif POMPA_AC (0): Kesinlik (Precision): 96.4%, Duyarlilik (Recall): 98.3%, F1-Skoru: 97.4%
+Sinif POMPA_KAPAT (1): Kesinlik (Precision): 96.2%, Duyarlilik (Recall): 96.8%, F1-Skoru: 96.5%
+Sinif OTOMATIK_MOD (2): Kesinlik (Precision): 97.7%, Duyarlilik (Recall): 92.0%, F1-Skoru: 94.8%
+Sinif DURUM_BILGISI (3): Kesinlik (Precision): 96.8%, Duyarlilik (Recall): 97.9%, F1-Skoru: 97.3%
+
+[OK] Tum egitim loglari 'training_log.txt' dosyasina basariyla kaydedildi.
